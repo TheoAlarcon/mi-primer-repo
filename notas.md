@@ -7,3 +7,4 @@ git push sube los commits a GitHub
 git pull trae los cambios desde github
 git clone descarga un repositorio completo
 el hash es el identificador unico de cada commit
+HEAD marca en que commit estoy parado
