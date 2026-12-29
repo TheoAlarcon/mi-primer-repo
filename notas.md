@@ -5,3 +5,4 @@ git commit guarda los cambios en el historial local
 git log muestra el historial de commits
 git push sube los commits a GitHub
 git pull trae los cambios desde github
+git clone descarga un repositorio completo
