@@ -4,3 +4,4 @@ git add prepara los cambios para el commit
 git commit guarda los cambios en el historial local
 git log muestra el historial de commits
 git push sube los commits a GitHub
+git pull trae los cambios desde github
