@@ -1,4 +1,5 @@
-# Version A
+# Versión A y B
+rama-b
 
 Repositorio de practica de Git: comandos basicos y notas de aprendizaje.
 
