@@ -1,4 +1,4 @@
-# mi-primer-repo
+# Version B
 
 Repositorio de practica de Git: comandos basicos y notas de aprendizaje.
 
